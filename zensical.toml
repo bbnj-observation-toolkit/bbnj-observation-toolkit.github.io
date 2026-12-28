@@ -12,8 +12,25 @@ site_name = "BBNJ Observation Toolkit"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+  { "Home" = "index.md" },
+  { "Introduction" = ["introduction/index.md"] },
+  { "Part 1" = [
+    "part-1/index.md",
+    "part-1/chapter-1.md",
+    "part-1/chapter-2.md",
+  ] },
+  { "Part 2" = [
+    "part-2/index.md",
+    "part-2/chapter-3.md",
+  ] },
+  { "Appendices" = [
+    "appendices/index.md",
+    "appendices/appendix-a.md",
+    "appendices/glossary.md",
+  ] },
+  { "Contributing" = [
+    "contributing/markdown.md",
+  ] },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -44,12 +61,12 @@ features = [
   "navigation.path",
   # "navigation.prune",
   "navigation.sections",
-  # "navigation.tabs",
-  # "navigation.tabs.sticky",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
   "search.highlight",
-  # "toc.follow",
+  "toc.follow",
   # "toc.integrate",
 ]
 
@@ -109,7 +126,9 @@ pymdownx.keys = {}
 pymdownx.magiclink = {}
 pymdownx.mark = {}
 pymdownx.smartsymbols = {}
-# pymdownx.snippets.base_path = "includes"
+pymdownx.snippets.base_path = ["includes"]
+pymdownx.snippets.auto_append = ["abbreviations.md"]
+pymdownx.snippets.check_paths = true
 pymdownx.superfences.custom_fences = [
   { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]
