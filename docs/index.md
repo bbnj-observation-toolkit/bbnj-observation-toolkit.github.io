@@ -15,7 +15,6 @@ their work can contribute to its successful implementation.
     ---
 
     Why BBNJ matters, why to contribute, and why this document exists.
-    Testing Edits!
 
     [:octicons-arrow-right-24: Read the introduction](introduction/index.md)
 
