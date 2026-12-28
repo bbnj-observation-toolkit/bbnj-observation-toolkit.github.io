@@ -1,6 +1,0 @@
-/* Larger body text than the theme default (0.75rem). Print size is unchanged. */
-@media screen {
-  .md-typeset {
-    font-size: 1rem;
-  }
-}
