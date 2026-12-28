@@ -1,15 +1,15 @@
 [project]
-# TODO: set to the published URL (needed for instant navigation and sitemap)
-site_url = "https://www.example.com/"
+site_url = "https://bbnj-observation-toolkit.github.io/"
 site_name = "BBNJ Observation Toolkit"
 site_description = "Guidelines for data collection and sharing to support the implementation of the BBNJ Agreement"
-# site_description = "Your project description"
 # site_author = "Your name"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
+repo_url = "https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io"
+repo_name = "bbnj-observation-toolkit/bbnj-observation-toolkit.github.io"
+# Edit links are off: chapter pages are generated from the .docx, so edits
+# to them would be overwritten by the next import.
 # edit_uri = "edit/main/docs/"
 
 nav = [
@@ -108,9 +108,10 @@ scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to system preference"
 
-# [[project.extra.social]]
-# icon = "fontawesome/brands/github"
-# link = "https://github.com/user/repo"
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/bbnj-observation-toolkit"
+name = "BBNJ Observation Toolkit on GitHub"
 
 # [[project.extra.social]]
 # icon = "fontawesome/brands/mastodon"
