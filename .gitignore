@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Zensical build output and cache
+site/
+.cache/
+
+.DS_Store
