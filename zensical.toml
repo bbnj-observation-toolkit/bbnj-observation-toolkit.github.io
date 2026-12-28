@@ -2,6 +2,7 @@
 # TODO: set to the published URL (needed for instant navigation and sitemap)
 site_url = "https://www.example.com/"
 site_name = "BBNJ Observation Toolkit"
+site_description = "Guidelines for data collection and sharing to support the implementation of the BBNJ Agreement"
 # site_description = "Your project description"
 # site_author = "Your name"
 
@@ -13,21 +14,32 @@ site_name = "BBNJ Observation Toolkit"
 
 nav = [
   { "Home" = "index.md" },
-  { "Introduction" = ["introduction/index.md"] },
-  { "Part 1" = [
-    "part-1/index.md",
-    "part-1/chapter-1.md",
-    "part-1/chapter-2.md",
+  { "Introduction" = "introduction/index.md" },
+  { "Guidelines" = [
+    # BEGIN generated: guidelines
+    "guidelines/index.md",
+    "guidelines/01-seafloor-echosounders-sonars-seabed-mapping.md",
+    "guidelines/02-active-acoustic-systems-observing-pelagic.md",
+    "guidelines/03-passive-acoustic-monitoring-observing-ocean.md",
+    "guidelines/04-hydrographic-observations.md",
+    "guidelines/05-geological-sampling.md",
+    "guidelines/06-video-imagery-observing-benthic.md",
+    "guidelines/07-baited-camera-systems-remote-underwater.md",
+    "guidelines/09-benthic-biological-sampling-microfauna-microbiota.md",
+    "guidelines/10-benthic-biological-sampling-meiofauna-macrofauna.md",
+    "guidelines/11-benthic-biological-sampling-megafauna.md",
+    "guidelines/12-pelagic-biological-observations.md",
+    "guidelines/13-environmental-dna-rna.md",
+    "guidelines/14-specimen-based-genomic-sampling.md",
+    "guidelines/15-megafauna-aerial-visual-surveys.md",
+    "guidelines/16-charismatic-megafauna-tracking.md",
+    "guidelines/17-debris-plastic-marine-macrolitter.md",
+    "guidelines/18-debris-plastic-marine-microplastics.md",
+    "guidelines/19-chemical-pollutants.md",
+    "guidelines/20-atmospheric-research.md",
+    # END generated: guidelines
   ] },
-  { "Part 2" = [
-    "part-2/index.md",
-    "part-2/chapter-3.md",
-  ] },
-  { "Appendices" = [
-    "appendices/index.md",
-    "appendices/appendix-a.md",
-    "appendices/glossary.md",
-  ] },
+  { "Glossary" = "glossary.md" },
   { "Contributing" = [
     "contributing/markdown.md",
   ] },

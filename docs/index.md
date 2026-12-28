@@ -1,8 +1,12 @@
-# BBNJ Observation Toolkit
+# Guidelines for data collection and sharing to support the implementation of the BBNJ Agreement
 
-!!! info "Work in progress"
-    This site is being set up. Chapter pages are placeholders until the
-    source document is converted.
+!!! warning "Draft"
+    This is a working draft. Text <mark>highlighted like this</mark> marks
+    editorial notes and sections still waiting for content.
+
+The **BBNJ Guidelines for Scientists** are designed to help researchers
+navigate the evolving requirements of the BBNJ Agreement and understand how
+their work can contribute to its successful implementation.
 
 <div class="grid cards" markdown>
 
@@ -10,32 +14,25 @@
 
     ---
 
-    Purpose, audience, and how to use this toolkit.
+    Why BBNJ matters, why to contribute, and why this document exists.
 
     [:octicons-arrow-right-24: Read the introduction](introduction/index.md)
 
--   **Part 1**
+-   **Data Collection & Sharing Guidelines**
 
     ---
 
-    First part of the document.
+    Short guidelines for each sampling technique, from seabed mapping to
+    atmospheric research.
 
-    [:octicons-arrow-right-24: Go to Part 1](part-1/index.md)
+    [:octicons-arrow-right-24: Browse the guidelines](guidelines/index.md)
 
--   **Part 2**
-
-    ---
-
-    Second part of the document.
-
-    [:octicons-arrow-right-24: Go to Part 2](part-2/index.md)
-
--   **Appendices**
+-   **Glossary**
 
     ---
 
-    Reference material and glossary.
+    Acronyms and terms used throughout the guidelines.
 
-    [:octicons-arrow-right-24: Go to appendices](appendices/index.md)
+    [:octicons-arrow-right-24: Open the glossary](glossary.md)
 
 </div>

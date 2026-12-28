@@ -1,0 +1,43 @@
+# 2.14 Specimen-Based Genomic Sampling
+
+*Contributing Authors: Nester, G., and Weinnig, A.*
+
+**Keywords: <mark>\[Please Add\]</mark>**
+
+## 2.14.1 Overview
+
+Encompasses approaches that generate sequence data from collected organisms or their tissues, rather than from environmental material. It includes, but is not limited to, DNA barcoding and multi-locus sequencing, whole-genome sequencing and reference genome production, target capture and reduced-representation approaches, population genomics, transcriptomics, and associated tissue, DNA, and RNA archiving. These approaches provide information ranging from species identification and delimitation to phylogenetic placement, population structure and connectivity, adaptive variation, and the reference sequences on which eDNA and other molecular methods depend.
+
+## 2.14.2 BBNJ Relevance
+
+Specimen-based genomic sampling provides direct information on genetic diversity and can support species identification and discovery, reveal population connectivity and adaptive variation, and establish genetic baselines for monitoring change. It is also directly relevant to the BBNJ Agreement provisions on marine genetic resources and digital sequence information, including notification, data management and benefit-sharing requirements.
+
+## 2.14.3 Common Observations/Technologies
+
+Vouchered specimens with linked tissue subsamples as the core observation, since a sequence without a voucher cannot be re-examined. Where the whole organism cannot be retained, retain a partial voucher, an image voucher with a stable specimen page, and a documented catalogue number. Prioritise taxa that fill reference-database gaps, taxa relevant to the management question, and taxa likely to represent undescribed species. Collect tissue in a form and quantity appropriate to the intended sequencing: barcoding tolerates degraded and small samples, whereas long-read reference genomes require high-molecular-weight DNA and therefore substantially more careful and rapid handling. Record collection platform, depth, position, date/time, habitat, and associated oceanographic context, and link every tissue and extract back to the parent specimen with a persistent identifier. Where possible, collect multiple individuals per taxon rather than a single specimen, to allow species delimitation and population-level work later. Wherever specimens are taken alongside eDNA sampling, treat the genomic vouchers as the reference layer that makes the eDNA interpretable.
+
+## 2.14.4 Community Standards
+
+There is no deep-sea-specific genomic sampling standard, and the existing genome-project standards were not written with deep-sea recovery constraints in mind. EBP guidance provides the most developed foundation for sample acquisition, DNA quality, vouchering, and metadata, and BOLD/BCDM provides the equivalent for barcoding, but both assume faster and warmer-to-cold-chain transitions than a deep submergence recovery allows. Collection may use ROVs, HOVs, submersible manipulators and suction samplers, trawls, dredges, cores, grabs, baited traps, and long lines, each with very different effects on tissue integrity. The critical and under-standardised variable is time-to-preservation: decompression, warming during ascent, and time on deck degrade nucleic acids before the sample ever reaches a freezer, so subsampling and preservation should be planned as a deck workflow, not a lab step. Use documented preservation choices (ethanol, RNAlater or equivalent, flash freezing, −80 °C) matched to the intended analysis, avoid cross-contamination between specimens during manipulator recovery and sorting, and photograph specimens fresh before preservation because colour and morphology are lost rapidly. Retain remaining tissue and extracts in a recognised biorepository rather than a personal freezer. As with eDNA, a minimum-requirements approach — what must be recorded and preserved, rather than one prescribed method — is the realistic path for the deep sea, where platform and recovery conditions vary enormously.
+
+Existing Genome-Project Standards:
+
+-   [Earth BioGenome Project (EBP) sample collection and processing standards](https://www.earthbiogenome.org/sample-collection-processing): recommended standards for DNA quantity, quality, vouchers, and metadata for biodiverse reference genome creation, with the [2025 best-practice guidance published in GigaScience](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf041/8152780). [\[earthbiogenome.org\]](https://www.earthbiogenome.org/sample-collection-processing), [\[academic.oup.com\]](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf041/8152780)
+
+-   [Vertebrate Genomes Project (VGP)](https://vertebrategenomesproject.org/) and Darwin Tree of Life (DToL): assembly quality benchmarks and taxon-focused project workflows that most national and regional genome projects now align to.
+
+-   [BOLD / BARCODE standards](https://boldsystems.org/resource-hub/standards/): community data standards for DNA barcoding, including the Barcode Core Data Model (BCDM), which aligns barcode records with Darwin Core and covers sequences, specimens, taxonomy, localities, dates, and associated metadata. [\[boldsystems.org\]](https://boldsystems.org/resource-hub/standards/)
+
+-   [GGBN Data Standard](https://wiki.ggbn.org/ggbn/GGBN_Data_Standard): terms and controlled vocabularies for tissue, DNA/RNA, and environmental samples in biodiversity repositories, including permit and legal-provision fields. It is designed to be used *with* Darwin Core or ABCD, incorporates MIxS molecular terms, and is not a stand-alone standard. [\[wiki.ggbn.org\]](https://wiki.ggbn.org/ggbn/GGBN_Data_Standard), [\[academic.oup.com\]](https://academic.oup.com/database/article/doi/10.1093/database/baw125/2630516)
+
+-   Darwin Core and MIxS: the underlying occurrence and sequence-metadata standards that BCDM and GGBN both extend.
+
+## 2.14.5 Data Sharing Pathways
+
+**Treat a genomic sample as four linked records — voucher, physical sub-sample, sequence, and occurrence — and expect them to live in different systems.** Deposit raw reads and assemblies in [INSDC](https://www.insdc.org/) ([ENA](https://www.ebi.ac.uk/ena/browser/) / [NCBI](https://www.ncbi.nlm.nih.gov/) / [DDBJ](https://www.ddbj.nig.ac.jp/)), registering the sample in BioSample/BioSamples with a resolvable specimen_voucher so the sequence stays anchored to the physical specimen. Submit barcode records to [BOLD](https://boldsystems.org/), where BIN clustering provides a species proxy for the many deep-sea lineages that have no formal description yet. Register tissue and DNA holdings through the https://www.ggbn.org/ using the GGBN Data Standard, which also carries the permit and legal-provision fields relevant to ABNJ material. Publish the specimen occurrences themselves to OBIS and/or GBIF in Darwin Core. Use MIxS for sequence metadata, and keep accession numbers, catalogue numbers, and occurrence IDs cross-referenced in all four systems so the records can be reassembled by anyone downstream.
+
+## 2.14.6 Additional Considerations
+
+**Plan the voucher, the repository, and the permissions before the dive, not after sequencing.** Retain the full chain: collection event, platform and gear, specimen and voucher identifiers, tissue subsample and preservation method, time-to-preservation, extraction method, library preparation and sequencing platform, assembly and annotation versions, taxonomic identification and who made it, and the repository holding the remaining material. Deep-sea taxonomy moves slowly, so identifications should be recorded as provisional where appropriate and updated in the source records rather than only in a paper. Destructive sampling deserves explicit decision-making: deep-sea material is expensive and often irreplaceable, and where a specimen may be consumed entirely, retain a DNA voucher or whole-genome-amplified subset so something remains for future reanalysis. Reference databases are strongly biased toward shallow and well-studied taxa, which means new deep-sea sequences have outsized value — depositing them promptly is itself a contribution to the eDNA reference layer. For BBNJ implementation, note that Part II covers both the physical material and the associated digital sequence information, and that collection, storage, transfer, and DSI generation and use carry notification and benefit-sharing obligations, so provenance, standardised batch identifiers, embargo timing, and capacity-sharing arrangements should be built into the sampling plan from the outset.
+
+<mark>\[Note to add Appendix with table of taxon specific preservation and sampling method.\]</mark>

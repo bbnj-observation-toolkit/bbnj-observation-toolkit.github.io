@@ -8,3 +8,6 @@ dependencies = []
 dev = [
     "zensical>=0.1.8",
 ]
+import = [
+    "pypandoc-binary>=1.17",
+]
