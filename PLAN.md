@@ -7,20 +7,23 @@ built with Zensical, maintained in Git, and deployed automatically.
 
 - [x] uv project with Zensical as a locked dev dependency
 - [x] Basic Zensical site from the official template
-- [x] Multi-part skeleton (Introduction / Parts / Appendices) with tabbed navigation
+- [x] Tabbed navigation skeleton
 - [x] Shared abbreviations file auto-appended to every page
 - [x] GitHub Actions: strict build on PRs, deploy to Pages on `main`
 
 ## Phase 1: Content conversion
 
-- [ ] Get the source document and decide the canonical split (part, then chapter, then section)
-- [ ] Convert to Markdown (e.g. `pandoc source.docx -t gfm --extract-media=docs/assets`)
-      and clean up headings, tables, and footnotes by hand
-- [ ] One file per chapter; keep heading levels consistent (`#` = chapter title)
-- [ ] Move images into `docs/assets/<part>/`; add alt text
-- [ ] Convert callouts and boxes into admonitions (`!!! note`, `??? tip`)
-- [ ] Build the glossary and fill out `includes/abbreviations.md`
-- [ ] Replace placeholder nav entries in `zensical.toml`
+- [x] Import `BBNJ_Guidelines_Scientists_v3.docx` with a re-runnable script
+      (pandoc + Lua filter): Introduction page + one page per section 2.N
+- [x] Footnotes, tables, links and editor highlights carried over
+- [x] "Section 2.x" cross-references turned into links
+- [x] Acronym glossary + hover tooltips
+- [ ] Decide the source of truth going forward: Word + re-import, or Markdown
+- [ ] Fill sections that are still placeholders (2.11, 2.15, 2.19, keywords)
+      and resolve highlighted editor notes, in the source document
+- [ ] Section numbering: the source skips 2.8; keep or renumber
+- [ ] Turn "NOTE:" paragraphs into admonitions (`!!! note`)
+- [ ] Shorter nav titles for chapters with long names (e.g. 2.7)
 
 ## Phase 2: Navigation and findability
 
