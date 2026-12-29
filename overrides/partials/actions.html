@@ -1,0 +1,49 @@
+{#-
+  Override of zensical-ui 0.0.47 partials/actions.html.
+  Adds a "Suggest an update" button that opens the content-update issue
+  form with the section, title and page URL pre-filled. Everything below
+  the button is the theme's original partial; re-copy it after upgrades.
+-#}
+{% if config.repo_url and page.title %}
+  {% set issue_url = config.repo_url ~ "/issues/new?template=1-content-update.yml"
+    ~ "&title=" ~ ("[Update]: " ~ page.title | striptags) | urlencode
+    ~ "&section=" ~ page.title | striptags | urlencode
+    ~ "&page=" ~ (page.canonical_url or "") | urlencode %}
+  <a href="{{ issue_url }}" title="Suggest an update" class="md-content__button md-icon" target="_blank" rel="noopener">
+    <span aria-hidden="true">
+      {% include ".icons/lucide/message-square-plus.svg" %}
+    </span>
+    <span class="md-visually-hidden">Suggest an update</span>
+  </a>
+{% endif %}
+{% if "content.action.copy" in features and page.markdown_url %}
+  <button type="button" title="{{ lang.t('action.copy') }}" aria-label="{{ lang.t('action.copy') }}" class="md-content__button md-icon" data-md-copy-url="{{ page.markdown_url | url }}">
+    {% set icon = config.theme.icon.copy or "material/content-copy" %}
+    {% include ".icons/" ~ icon ~ ".svg" %}
+  </button>
+{% endif %}
+{% if page.edit_url %}
+  {% if "content.action.edit" in features %}
+    <a href="{{ page.edit_url }}" title="{{ lang.t('action.edit') }}" class="md-content__button md-icon" rel="edit">
+      {% set icon = config.theme.icon.edit or "material/file-edit-outline" %}
+      <span aria-hidden="true">
+        {% include ".icons/" ~ icon ~ ".svg" %}
+      </span>
+      <span class="md-visually-hidden">{{ lang.t('action.edit') }}</span>
+    </a>
+  {% endif %}
+  {% if "content.action.view" in features %}
+    {% if "/blob/" in page.edit_url %}
+      {% set part = "/blob/" %}
+    {% else %}
+      {% set part = "/edit/" %}
+    {% endif %}
+    <a href="{{ page.edit_url | replace(part, '/raw/') }}" title="{{ lang.t('action.view') }}" class="md-content__button md-icon">
+      {% set icon = config.theme.icon.view or "material/file-eye-outline" %}
+      <span aria-hidden="true">
+        {% include ".icons/" ~ icon ~ ".svg" %}
+      </span>
+      <span class="md-visually-hidden">{{ lang.t('action.view') }}</span>
+    </a>
+  {% endif %}
+{% endif %}
