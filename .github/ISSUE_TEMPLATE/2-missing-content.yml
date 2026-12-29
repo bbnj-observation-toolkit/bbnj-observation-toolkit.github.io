@@ -1,0 +1,69 @@
+name: Contribute missing content
+description: Provide text for a section marked "[Please add content]" or other highlighted gaps.
+title: "[Content]: "
+labels: ["missing-content", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Some sections are still drafts: gaps are shown on the site
+        <mark>highlighted</mark>. Use this form to provide the missing text.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        # BEGIN generated: sections
+        - "Home"
+        - "Introduction"
+        - "Data Collection & Sharing Guidelines"
+        - "2.1 Seafloor Echosounders & Sonars: Seabed Mapping"
+        - "2.2 Active Acoustic Systems: Observing Pelagic Communities"
+        - "2.3 Passive Acoustic Monitoring (PAM): Observing the Ocean Soundscape"
+        - "2.4 Hydrographic Observations"
+        - "2.5 Geological Sampling"
+        - "2.6 Video/Imagery: Observing Benthic Communities"
+        - "2.7 Baited Camera Systems: Baited, Remote Underwater Video (BRUVs) (Benthic & Pelagic), Drop Cameras and Landers"
+        - "2.9 Benthic Biological Sampling: Microfauna and Microbiota"
+        - "2.10 Benthic Biological Sampling: Meiofauna & Macrofauna"
+        - "2.11 Benthic Biological Sampling: Megafauna (e.g., Corals, Sponges, Mussels, Clams etc)"
+        - "2.12 Pelagic Biological Observations"
+        - "2.13 Environmental DNA/RNA"
+        - "2.14 Specimen-Based Genomic Sampling"
+        - "2.15 Megafauna Aerial & Visual Surveys"
+        - "2.16 Charismatic Megafauna Tracking (e.g., mammals, seabirds, turtles, fishes)"
+        - "2.17 Debris/Plastic: Marine Macrolitter"
+        - "2.18 Debris/Plastic: Marine Microplastics"
+        - "2.19 Chemical Pollutants"
+        - "2.20 Atmospheric Research"
+        - "Glossary"
+        - "Whole site / not sure"
+        # END generated: sections
+    validations:
+      required: true
+  - type: input
+    id: subsection
+    attributes:
+      label: Subsection
+      placeholder: e.g. 2.11.1 Overview, or Keywords
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+  - type: textarea
+    id: content
+    attributes:
+      label: Proposed text
+      description: Markdown is welcome but not required.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: References
+      description: Standards, manuals or publications cited in the text.
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your name and affiliation
+      description: Contributing authors are listed at the top of each section.

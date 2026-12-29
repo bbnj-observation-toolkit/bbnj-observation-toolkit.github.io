@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to contribute
+    url: https://bbnj-observation-toolkit.github.io/contributing/
+    about: Read how suggestions are reviewed and how to edit pages directly.
