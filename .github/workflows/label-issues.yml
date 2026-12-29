@@ -1,0 +1,62 @@
+name: Label issues
+# Adds labels from the issue form answers so issues can be filtered by
+# section ("section: 2.13") and kind of change ("type: correction").
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const body = context.payload.issue.body || "";
+
+            // Issue forms render each answer as "### <label>\n\n<answer>".
+            function answer(label) {
+              const re = new RegExp(`^### ${label}\\s*\\n+([\\s\\S]*?)(?=\\n### |$)`, "m");
+              const m = body.match(re);
+              const value = m && m[1].trim();
+              return value && value !== "_No response_" ? value : null;
+            }
+
+            const labels = [];
+
+            let section = answer("Section");
+            if (!section || section.startsWith("Whole site")) {
+              // Fall back to the chapter in the page URL: /guidelines/13-... -> 2.13
+              const url = answer("Page URL") || "";
+              const m = url.match(/\/guidelines\/(\d{2})-/);
+              if (m) section = `2.${Number(m[1])}`;
+            }
+            if (section) {
+              const num = section.match(/^(\d+(?:\.\d+)*)\s/);
+              const name = num ? num[1] : section.toLowerCase();
+              labels.push(`section: ${name}`.slice(0, 50));
+            }
+
+            // Keep in sync with the "Type of change" options in 1-content-update.yml.
+            const kinds = {
+              Correction: "correction",
+              Outdated: "outdated",
+              New: "new-resource",
+              Broken: "broken-link",
+              Clarification: "clarification",
+              Other: "other",
+            };
+            const kind = answer("Type of change");
+            const kindLabel = kind && kinds[kind.split(" ")[0]];
+            if (kindLabel) labels.push(`type: ${kindLabel}`);
+
+            if (labels.length) {
+              // Labels that do not exist yet are created automatically.
+              await github.rest.issues.addLabels({
+                ...context.repo,
+                issue_number: context.issue.number,
+                labels,
+              });
+              core.info(`Added labels: ${labels.join(", ")}`);
+            }
