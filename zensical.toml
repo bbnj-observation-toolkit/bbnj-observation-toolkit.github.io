@@ -8,15 +8,12 @@ site_description = "Guidelines for data collection and sharing to support the im
 
 repo_url = "https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io"
 repo_name = "bbnj-observation-toolkit/bbnj-observation-toolkit.github.io"
-# Edit links are off: chapter pages are generated from the .docx, so edits
-# to them would be overwritten by the next import.
-# edit_uri = "edit/main/docs/"
+edit_uri = "edit/main/docs/"
 
 nav = [
   { "Home" = "index.md" },
   { "Introduction" = "introduction/index.md" },
   { "Guidelines" = [
-    # BEGIN generated: guidelines
     "guidelines/index.md",
     "guidelines/01-seafloor-echosounders-sonars-seabed-mapping.md",
     "guidelines/02-active-acoustic-systems-observing-pelagic.md",
@@ -37,7 +34,6 @@ nav = [
     "guidelines/18-debris-plastic-marine-microplastics.md",
     "guidelines/19-chemical-pollutants.md",
     "guidelines/20-atmospheric-research.md",
-    # END generated: guidelines
   ] },
   { "Glossary" = "glossary.md" },
   { "Contributing" = [
@@ -55,7 +51,7 @@ nav = [
 language = "en"
 features = [
   "announce.dismiss",
-  # "content.action.edit",
+  "content.action.edit",
   # "content.action.view",
   "content.code.annotate",
   "content.code.copy",

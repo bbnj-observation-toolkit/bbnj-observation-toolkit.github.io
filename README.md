@@ -21,29 +21,19 @@ Do not set `UV_LINK_MODE=symlink`; Zensical does not support it.
 | `docs/introduction/` | Section 1 of the guidelines |
 | `docs/guidelines/` | Section 2: one file per chapter (`NN-*.md` = section 2.NN) |
 | `docs/glossary.md` | Acronym glossary |
-| `scripts/import_docx.py` | Re-imports the source `.docx` into `docs/` |
 | `includes/abbreviations.md` | Abbreviations auto-appended to every page (hover tooltips) |
 | `.github/workflows/docs.yml` | Strict build on PRs; deploy to GitHub Pages on `main` |
 
-## Importing the source document
+## Source of truth
 
-The guidelines are written in Word. The `.docx` (and any PDF export) is kept
-in the project root but is gitignored; it is never committed. To regenerate
-the pages from a new version:
+The Markdown files in `docs/` are the source of truth. The guidelines were
+imported once from the Word document `BBNJ_Guidelines_Scientists_v3.docx`
+(the importer lives in git history at commit `4843ea6`); the Word file is no
+longer edited or re-imported. Source documents in the project root stay
+gitignored.
 
-```sh
-uv run --group import scripts/import_docx.py BBNJ_Guidelines_Scientists_v3.docx
-uv run zensical build --strict
-```
-
-This overwrites `docs/introduction/index.md` and everything in
-`docs/guidelines/`, and rewrites the Guidelines block of `nav`. Any edits made
-directly to those Markdown files are lost, so pick one source of truth: keep
-editing in Word and re-import, or switch to editing Markdown and stop
-re-importing.
-
-Highlighted text in Word (editor notes, `[Please add content]`) is kept and
-shown highlighted on the site.
+To add a chapter: create `docs/guidelines/NN-name.md`, add it to `nav` in
+`zensical.toml`, then run `uv run zensical build --strict`.
 
 ## Acronyms
 

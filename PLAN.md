@@ -13,14 +13,14 @@ built with Zensical, maintained in Git, and deployed automatically.
 
 ## Phase 1: Content conversion
 
-- [x] Import `BBNJ_Guidelines_Scientists_v3.docx` with a re-runnable script
+- [x] One-time import of `BBNJ_Guidelines_Scientists_v3.docx`
       (pandoc + Lua filter): Introduction page + one page per section 2.N
 - [x] Footnotes, tables, links and editor highlights carried over
 - [x] "Section 2.x" cross-references turned into links
 - [x] Acronym glossary + hover tooltips
-- [ ] Decide the source of truth going forward: Word + re-import, or Markdown
+- [x] Source of truth: Markdown in `docs/` (Word import retired)
 - [ ] Fill sections that are still placeholders (2.11, 2.15, 2.19, keywords)
-      and resolve highlighted editor notes, in the source document
+      and resolve highlighted editor notes
 - [ ] Section numbering: the source skips 2.8; keep or renumber
 - [ ] Turn "NOTE:" paragraphs into admonitions (`!!! note`)
 - [ ] Shorter nav titles for chapters with long names (e.g. 2.7)
