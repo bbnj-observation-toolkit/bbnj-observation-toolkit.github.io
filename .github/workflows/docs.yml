@@ -15,6 +15,8 @@ jobs:
         with:
           enable-cache: false
       - run: uv sync --locked
+      - name: Check issue form sections match the nav
+        run: uv run scripts/sync_issue_forms.py --check
       - run: uv run zensical build --clean --strict
       - if: github.event_name == 'push'
         uses: actions/upload-pages-artifact@v5

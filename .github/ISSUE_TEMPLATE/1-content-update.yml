@@ -1,0 +1,91 @@
+name: Suggest a content update
+description: Correct, update or add to the information in the guidelines.
+title: "[Update]: "
+labels: ["content-update", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the guidelines accurate. Fill in what you can;
+        only the suggested change is required.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Which part of the guidelines does this concern?
+      options:
+        # BEGIN generated: sections
+        - "Home"
+        - "Introduction"
+        - "Data Collection & Sharing Guidelines"
+        - "2.1 Seafloor Echosounders & Sonars: Seabed Mapping"
+        - "2.2 Active Acoustic Systems: Observing Pelagic Communities"
+        - "2.3 Passive Acoustic Monitoring (PAM): Observing the Ocean Soundscape"
+        - "2.4 Hydrographic Observations"
+        - "2.5 Geological Sampling"
+        - "2.6 Video/Imagery: Observing Benthic Communities"
+        - "2.7 Baited Camera Systems: Baited, Remote Underwater Video (BRUVs) (Benthic & Pelagic), Drop Cameras and Landers"
+        - "2.9 Benthic Biological Sampling: Microfauna and Microbiota"
+        - "2.10 Benthic Biological Sampling: Meiofauna & Macrofauna"
+        - "2.11 Benthic Biological Sampling: Megafauna (e.g., Corals, Sponges, Mussels, Clams etc)"
+        - "2.12 Pelagic Biological Observations"
+        - "2.13 Environmental DNA/RNA"
+        - "2.14 Specimen-Based Genomic Sampling"
+        - "2.15 Megafauna Aerial & Visual Surveys"
+        - "2.16 Charismatic Megafauna Tracking (e.g., mammals, seabirds, turtles, fishes)"
+        - "2.17 Debris/Plastic: Marine Macrolitter"
+        - "2.18 Debris/Plastic: Marine Microplastics"
+        - "2.19 Chemical Pollutants"
+        - "2.20 Atmospheric Research"
+        - "Glossary"
+        - "Whole site / not sure"
+        # END generated: sections
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of change
+      options:
+        - Correction (something is wrong)
+        - Outdated information
+        - New resource, standard or repository
+        - Broken or wrong link
+        - Clarification (hard to understand)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      description: Filled in automatically if you used the "Suggest an update" button.
+      placeholder: https://bbnj-observation-toolkit.github.io/guidelines/...
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Paste the sentence or passage you want changed, if any.
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Suggested change
+      description: What should it say instead, or what should be added?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or reference
+      description: A DOI, link or publication that supports the change.
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your name and affiliation (optional)
+      description: Used if you would like to be credited.
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I'm happy to be credited as a contributor.
