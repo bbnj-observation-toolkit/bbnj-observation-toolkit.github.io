@@ -37,6 +37,7 @@ nav = [
   ] },
   { "Glossary" = "glossary.md" },
   { "Contributing" = [
+    "contributing/index.md",
     "contributing/markdown.md",
   ] },
 ]

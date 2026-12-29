@@ -40,4 +40,14 @@ To add a chapter: create `docs/guidelines/NN-name.md`, add it to `nav` in
 Add an acronym to both `includes/abbreviations.md` (hover tooltip on every
 page) and `docs/glossary.md` (glossary page).
 
+## Contributions
+
+Outside contributors use GitHub issue forms (`.github/ISSUE_TEMPLATE/`),
+reached from the *Suggest an update* button on every page
+(`overrides/partials/actions.html`). Issues are labelled automatically by
+section and type (`.github/workflows/label-issues.yml`). The forms' Section
+dropdown is generated from `nav`: after changing chapters, run
+`uv run scripts/sync_issue_forms.py` (CI checks it). See
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
 See [PLAN.md](PLAN.md) for the project roadmap.
