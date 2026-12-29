@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+{% if page and "guidelines/" in page.url and page.url != "guidelines/" %}
+
+    <div class="guideline-contributor-banner">
+      <strong>Help shape these guidelines.</strong>
+      This is a living community resource.
+      We welcome your expertise and suggestions.
+      <a href="{{ 'contributing/markdown.md' | url }}">
+        Learn how to contribute →
+      </a>
+    </div>
+
+  {% endif %}
+
+  {{ super() }}
+
+{% endblock %}

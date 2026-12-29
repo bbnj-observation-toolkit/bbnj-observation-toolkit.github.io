@@ -17,26 +17,26 @@ nav = [
   { "Introduction" = "introduction/index.md" },
   { "Guidelines" = [
     # BEGIN generated: guidelines
-    "guidelines/index.md",
-    "guidelines/01-seafloor-echosounders-sonars-seabed-mapping.md",
-    "guidelines/02-active-acoustic-systems-observing-pelagic.md",
-    "guidelines/03-passive-acoustic-monitoring-observing-ocean.md",
-    "guidelines/04-hydrographic-observations.md",
-    "guidelines/05-geological-sampling.md",
-    "guidelines/06-video-imagery-observing-benthic.md",
-    "guidelines/07-baited-camera-systems-remote-underwater.md",
-    "guidelines/09-benthic-biological-sampling-microfauna-microbiota.md",
-    "guidelines/10-benthic-biological-sampling-meiofauna-macrofauna.md",
-    "guidelines/11-benthic-biological-sampling-megafauna.md",
-    "guidelines/12-pelagic-biological-observations.md",
-    "guidelines/13-environmental-dna-rna.md",
-    "guidelines/14-specimen-based-genomic-sampling.md",
-    "guidelines/15-megafauna-aerial-visual-surveys.md",
-    "guidelines/16-charismatic-megafauna-tracking.md",
-    "guidelines/17-debris-plastic-marine-macrolitter.md",
-    "guidelines/18-debris-plastic-marine-microplastics.md",
-    "guidelines/19-chemical-pollutants.md",
-    "guidelines/20-atmospheric-research.md",
+            "guidelines/index.md",
+        { "2.1 Seabed Mapping" = "guidelines/01-seafloor-echosounders-sonars-seabed-mapping.md" },
+        { "2.2 Active Acoustics" = "guidelines/02-active-acoustic-systems-observing-pelagic.md" },
+        { "2.3 Passive Acoustics" = "guidelines/03-passive-acoustic-monitoring-observing-ocean.md" },
+        { "2.4 Hydrographic Observations" = "guidelines/04-hydrographic-observations.md" },
+        { "2.5 Geological Sampling" = "guidelines/05-geological-sampling.md" },
+        { "2.6 Benthic Imagery" = "guidelines/06-video-imagery-observing-benthic.md" },
+        { "2.7 Baited Camera Systems" = "guidelines/07-baited-camera-systems-remote-underwater.md" },
+        { "2.9 Benthic Microfauna & Microbiota" = "guidelines/09-benthic-biological-sampling-microfauna-microbiota.md" },
+        { "2.10 Benthic Meiofauna & Macrofauna" = "guidelines/10-benthic-biological-sampling-meiofauna-macrofauna.md" },
+        { "2.11 Benthic Megafauna" = "guidelines/11-benthic-biological-sampling-megafauna.md" },
+        { "2.12 Pelagic Biology" = "guidelines/12-pelagic-biological-observations.md" },
+        { "2.13 Environmental DNA/RNA" = "guidelines/13-environmental-dna-rna.md" },
+        { "2.14 Genomic Sampling" = "guidelines/14-specimen-based-genomic-sampling.md" },
+        { "2.15 Aerial & Visual Surveys" = "guidelines/15-megafauna-aerial-visual-surveys.md" },
+        { "2.16 Megafauna Tracking" = "guidelines/16-charismatic-megafauna-tracking.md" },
+        { "2.17 Marine Macrolitter" = "guidelines/17-debris-plastic-marine-macrolitter.md" },
+        { "2.18 Marine Microplastics" = "guidelines/18-debris-plastic-marine-microplastics.md" },
+        { "2.19 Chemical Pollutants" = "guidelines/19-chemical-pollutants.md" },
+        { "2.20 Atmospheric Research" = "guidelines/20-atmospheric-research.md" },
     # END generated: guidelines
   ] },
   { "Glossary" = "glossary.md" },
@@ -45,12 +45,12 @@ nav = [
   ] },
 ]
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
 # variant = "classic"
-# custom_dir = "overrides"
+custom_dir = "overrides"
 # favicon = "images/favicon.png"
 language = "en"
 features = [
@@ -67,8 +67,8 @@ features = [
   # "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
-  "navigation.instant",
-  "navigation.instant.prefetch",
+  # "navigation.instant",
+ # "navigation.instant.prefetch",
   # "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",

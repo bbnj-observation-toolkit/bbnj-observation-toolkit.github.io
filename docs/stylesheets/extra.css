@@ -1,0 +1,499 @@
+
+/* ==========================================================
+   BBNJ OBSERVATION TOOLKIT
+   Custom visual identity
+
+   01. Brand palette
+   02. Light mode
+   03. Dark mode
+   04. Header and navigation
+   05. Content typography
+   06. Sidebars
+   07. Cards
+   08. Tables
+   09. Community participation
+   10. Glossary
+   ========================================================== */
+
+
+/* ==========================================================
+   01. BRAND PALETTE
+   ========================================================== */
+
+:root {
+  --ocean-navy: #123B55;
+  --ocean-blue: #246993;
+  --ocean-teal: #398F96;
+  --sea-mist: #E8F2F7;
+  --sea-foam: #F8FAFC;
+  --flamingo-pink: #CE1A52;
+}
+
+
+/* ==========================================================
+   02. LIGHT MODE
+   ========================================================== */
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--ocean-blue);
+  --md-primary-fg-color--light: var(--ocean-teal);
+  --md-primary-fg-color--dark: var(--ocean-navy);
+  --md-accent-fg-color: var(--ocean-blue);
+
+  --md-default-bg-color: var(--sea-foam);
+  --md-default-fg-color: #243746;
+  --md-typeset-color: #243746;
+  --md-typeset-a-color: var(--ocean-blue);
+
+  --toolkit-heading: var(--ocean-navy);
+  --toolkit-sidebar: var(--sea-mist);
+  --toolkit-card: #FFFFFF;
+  --toolkit-border: #CEDFE8;
+  --toolkit-active: #D3E5EF;
+  --toolkit-pink: var(--flamingo-pink);
+}
+
+
+/* ==========================================================
+   03. DARK MODE
+   ========================================================== */
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--ocean-blue);
+  --md-primary-fg-color--light: var(--ocean-teal);
+  --md-primary-fg-color--dark: var(--ocean-navy);
+  --md-accent-fg-color: #8DC9E9;
+
+  --md-default-bg-color: #101D28;
+  --md-default-fg-color: #E1EAF0;
+  --md-typeset-color: #E1EAF0;
+  --md-typeset-a-color: #8DC9E9;
+
+  --toolkit-heading: var(--sea-mist);
+  --toolkit-sidebar: #172C3C;
+  --toolkit-card: #172C3C;
+  --toolkit-border: #345064;
+  --toolkit-active: #25475D;
+  --toolkit-pink: #F05B89;
+}
+
+
+/* ==========================================================
+   04. HEADER AND NAVIGATION
+   ========================================================== */
+
+/* Header and navigation colors */
+
+.md-header,
+.md-tabs {
+  background-color: var(--ocean-blue);
+  color: #FFFFFF;
+}
+
+/* Header typography */
+
+.md-header__title {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.md-tabs__link {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Desktop header spacing */
+
+@media screen and (min-width: 76.25em) {
+  .md-header__inner {
+    min-height: 3rem;
+  }
+
+  .md-tabs__item {
+    height: 2.5rem;
+  }
+}
+
+/* Header search button */
+
+.md-search__button {
+  font-size: 0.85rem;
+}
+
+.md-header .md-search__button {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+}
+
+.md-header .md-search__button::before {
+  background-color: #FFFFFF;
+}
+
+.md-header .md-search__button:hover {
+  background-color: rgba(255, 255, 255, 0.20);
+}
+
+/* Search keyboard shortcut badge */
+
+.md-header .md-search__button::after {
+  background-color: var(--ocean-navy);
+  color: #FFFFFF;
+}
+
+/*
+   Search results are rendered inside an open Shadow DOM.
+   Standard stylesheet selectors cannot directly style them.
+   Search results customization remains a future enhancement.
+*/
+
+
+/* ==========================================================
+   05. CONTENT TYPOGRAPHY
+   ========================================================== */
+
+/* Content headings */
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  color: var(--toolkit-heading);
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  border-bottom: 3px solid var(--ocean-teal);
+  padding-bottom: 0.5em;
+}
+
+.md-typeset h2 {
+  font-weight: 600;
+}
+
+/* Homepage title */
+
+.md-typeset:has(.home-cards) h1 {
+  font-size: 2.4em;
+}
+
+/* Content link contrast */
+
+[data-md-color-scheme="slate"] .md-typeset a {
+  color: #8DC9E9;
+}
+[data-md-color-scheme="default"] .md-typeset a {
+  color: var(--ocean-blue);
+}
+
+/* Breadcrumb contrast in dark mode */
+
+[data-md-color-scheme="slate"] .md-path__link {
+  color: #A8BFCE;
+}
+
+
+/* ==========================================================
+   06. SIDEBARS
+   ========================================================== */
+
+/* Sidebar navigation links */
+
+.md-nav__link {
+  line-height: 1.4;
+}
+
+.md-nav__link--active {
+  background-color: var(--toolkit-active);
+  border-left: 3px solid var(--ocean-teal);
+  padding-left: 0.4rem;
+  font-weight: 600;
+  border-radius: 3px;
+}
+
+/* Sidebar navigation titles */
+
+.md-nav__title {
+  font-weight: 700;
+  color: var(--toolkit-heading);
+}
+
+/* Active subsection contrast in dark mode */
+
+[data-md-color-scheme="slate"]
+.md-sidebar--secondary .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+}
+
+/* Desktop sidebar panels and headings */
+
+@media screen and (min-width: 76.25em) {
+
+  .md-sidebar__scrollwrap {
+    background-color: var(--toolkit-sidebar);
+    border-radius: 6px;
+    padding: 0.35rem;
+  }
+
+  /* Left sidebar: Guidelines */
+
+  .md-sidebar--primary:has(a[href*="01-seafloor-echosounders"], a[href*="02-active-acoustic"])
+  .md-sidebar__scrollwrap::before {
+    content: "Guidelines";
+    display: block;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--toolkit-heading);
+    padding: 0.5rem 0.6rem;
+    margin-bottom: 0.4rem;
+    border-bottom: 2px solid var(--ocean-teal);
+  }
+
+  /* Right sidebar: On this page */
+
+  .md-sidebar--secondary .md-nav__title {
+    background: transparent;
+    box-shadow: none;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--toolkit-heading);
+    padding: 0.5rem 0.6rem;
+    margin-bottom: 0.4rem;
+    border-bottom: 2px solid var(--ocean-teal);
+  }
+}
+
+
+/* ==========================================================
+   07. CARDS
+   ========================================================== */
+
+/* Card grid spacing */
+
+.md-typeset .grid.cards {
+  gap: 1rem;
+}
+
+/* Card appearance and layout */
+
+.md-typeset .grid.cards > ul > li {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--toolkit-card);
+  border: 1px solid var(--toolkit-border);
+  border-radius: 8px;
+  padding: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Card hover state */
+
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--ocean-teal);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Card text and title hierarchy */
+
+.md-typeset .grid.cards > ul > li strong {
+  color: var(--toolkit-heading);
+}
+
+.md-typeset .grid.cards > ul > li > p:first-child strong {
+  font-size: 1.25em;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Card dividers */
+
+.md-typeset .grid.cards hr {
+  border-color: var(--toolkit-border);
+}
+
+/* Align card links at the bottom */
+
+.md-typeset .grid.cards > ul > li > p:last-child {
+  margin-top: auto;
+  margin-bottom: 0;
+  padding-top: 0.5rem;
+}
+
+/* Homepage two-column layout */
+
+.md-typeset .grid.home-cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Homepage single-column layout on small screens */
+
+@media screen and (max-width: 600px) {
+  .md-typeset .grid.home-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ==========================================================
+   08. TABLES
+   ========================================================== */
+
+/* Table typography */
+
+.md-typeset table:not([class]) {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* Table headers */
+
+.md-typeset table:not([class]) th {
+  background-color: var(--ocean-blue);
+  color: #FFFFFF;
+}
+
+/* Table borders */
+
+.md-typeset table:not([class]) td {
+  border-color: var(--toolkit-border);
+}
+
+/* Alternating row colors */
+
+[data-md-color-scheme="default"]
+.md-typeset table:not([class]) tbody tr:nth-child(even),
+[data-md-color-scheme="slate"]
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background-color: var(--toolkit-sidebar);
+}
+
+
+/* ==========================================================
+   09. COMMUNITY PARTICIPATION
+   ========================================================== */
+
+/* Community invitation callout */
+
+.md-typeset .community-callout {
+  background-color: var(--toolkit-sidebar);
+  border-left: 4px solid var(--toolkit-pink);
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+/* Community callout title */
+
+.md-typeset .community-callout > p:first-child strong {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: var(--toolkit-heading);
+}
+
+/* Community callout paragraph spacing */
+
+.md-typeset .community-callout > p:first-child {
+  margin-top: 0;
+}
+
+.md-typeset .community-callout > p:last-child {
+  margin-bottom: 0;
+}
+
+/* Community participation links */
+
+.md-typeset .community-callout a {
+  color: var(--toolkit-pink);
+  font-weight: 600;
+}
+
+
+/* ==========================================================
+   10. GLOSSARY
+   ========================================================== */
+
+/* Alphabetical navigation panel */
+
+.md-typeset .glossary-jump {
+  background: var(--toolkit-sidebar);
+  padding: 1rem;
+  border-radius: 6px;
+  line-height: 2;
+}
+
+/* Alphabetical navigation links */
+
+.md-typeset .glossary-jump a,
+.md-typeset .glossary-inactive {
+  display: inline-block;
+  font-size: 1.2em;
+  min-width: 1.4em;
+  text-align: center;
+}
+
+.md-typeset .glossary-jump a {
+  font-weight: 700;
+}
+
+/* Letters without glossary entries */
+
+.md-typeset .glossary-inactive {
+  opacity: 0.4;
+}
+
+/* Glossary letter headings */
+
+.md-typeset:has(.glossary-jump) h2 {
+  border-bottom: 2px solid var(--ocean-teal);
+  padding-bottom: 0.3rem;
+  scroll-margin-top: 6rem;
+}
+
+/* Glossary definition layout */
+
+.md-typeset .glossary-entries dl {
+  display: grid;
+  grid-template-columns: minmax(5rem, 15%) 1fr;
+  gap: 0.2rem 1rem;
+}
+
+.md-typeset .glossary-entries dt,
+.md-typeset .glossary-entries dd {
+  margin: 0;
+  padding: 0.2rem 0;
+}
+
+.md-typeset .glossary-entries dd p {
+  margin: 0;
+}
+
+/* ==========================================
+   GUIDELINE CONTRIBUTOR BANNER
+   ========================================== */
+
+.md-typeset .guideline-contributor-banner {
+  background-color: var(--toolkit-sidebar);
+  border-left: 4px solid var(--toolkit-pink);
+  border-radius: 6px;
+  padding: 0.65rem 0.9rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.7rem;
+  line-height: 1.6;
+}
+
+.md-typeset .guideline-contributor-banner strong {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--toolkit-heading);
+  margin-bottom: 0.2rem;
+}
+
+.md-typeset .guideline-contributor-banner a {
+  color: var(--toolkit-pink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ==========================================================
+   END OF STYLESHEET
+   ========================================================== */
