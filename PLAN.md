@@ -53,7 +53,8 @@ built with Zensical, maintained in Git, and deployed automatically.
 - [x] Contributor guide in `docs/contributing/`, CONTRIBUTING.md, PR template
 - [x] Issue forms + "Suggest an update" button + auto-labelling
 - [ ] After first push: enable Discussions (optional), create a Projects
-      board (Triage → Accepted → In progress → Published), add `needs-source` label
+      board (Triage → Accepted → In progress → Published), create labels
+      `content-update`, `missing-content`, `site`, `triage`, `needs-source`
 - [ ] Versioned releases of the document (Zensical has no native versioning yet;
       its docs point to a transitional `mike` fork; revisit as Zensical matures)
 - [ ] Link checking and accessibility review before each release
