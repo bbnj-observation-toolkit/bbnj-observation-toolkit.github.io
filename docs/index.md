@@ -18,7 +18,7 @@ These guidelines are developed by the community, for the community. They are int
 
 We welcome your expertise, feedback, additions, and suggested revisions. Help us make this resource more useful for everyone.
 
-[:octicons-arrow-right-24: Learn how to contribute](contributing/markdown.md)
+[:octicons-arrow-right-24: Learn how to contribute](contributing/index.md)
 
 </div>
 
@@ -56,6 +56,6 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     Share your expertise, suggest improvements, and help shape the future of this resource.
 
-    [:octicons-arrow-right-24: Get involved](contributing/markdown.md)
+    [:octicons-arrow-right-24: Get involved](contributing/index.md)
 
 </div>

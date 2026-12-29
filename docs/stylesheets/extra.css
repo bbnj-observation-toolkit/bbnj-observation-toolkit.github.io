@@ -494,6 +494,94 @@
   white-space: nowrap;
 }
 
+/* =========================================
+   CONTRIBUTING PAGE
+   ========================================= */
+
+/* Contribution cards: two-column layout */
+.md-typeset .grid.contribution-cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* Stack cards on smaller screens */
+@media screen and (max-width: 600px) {
+  .md-typeset .grid.contribution-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contribution review process */
+.md-typeset .contribution-process {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  margin: 1.25rem 0 2rem;
+  padding: 1.75rem 1.5rem;
+  background-color: var(--toolkit-sidebar);
+  border: 1px solid rgba(57, 143, 150, 0.25);
+  border-radius: 8px;
+}
+
+.md-typeset .contribution-step {
+  position: relative;
+  text-align: center;
+  padding: 0 0.75rem;
+}
+
+.md-typeset .contribution-step > p:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 0.8rem;
+  background-color: #246993;
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.md-typeset .contribution-step > p:first-child .twemoji,
+.md-typeset .contribution-step > p:first-child svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.md-typeset .contribution-step strong {
+  font-size: 0.95rem;
+  color: var(--toolkit-heading);
+}
+
+.md-typeset .contribution-step:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 0.65rem;
+  right: -1.5rem;
+  font-size: 1.4rem;
+  color: #398F96;
+}
+
+/* Mobile contribution process */
+@media screen and (max-width: 600px) {
+  .md-typeset .contribution-process {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .md-typeset .contribution-step:not(:last-child)::after {
+    content: none;
+  }
+}
+
+/* Guideline contributor banner links */
+.md-typeset .guideline-contributor-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.5rem;
+  margin-top: 0.3rem;
+}
+
 /* ==========================================================
    END OF STYLESHEET
    ========================================================== */
