@@ -1,10 +1,10 @@
-# 2.13 Environmental DNA/RNA
+# 12. Environmental DNA/RNA
 
 *Contributing Authors: Nester, G., Rapp, J., Weinnig, A.*
 
 **Keywords:** Metabarcoding, eDNA, eRNA, water column, sediment, metagenomics, digital sequence information (DSI)
 
-## 2.13.1 Overview
+## 12.1 Overview
 
 Encompasses molecular approaches used to characterise biodiversity and community composition from environmental samples, including water, sediment, and other environmental material, rather than from individual organisms. It includes, but is not limited to, eDNA/eRNA metabarcoding, microbial marker-gene profiling, shotgun metagenomics, metatranscriptomics, and targeted qPCR/ddPCR assays. These approaches can target a broad range of organisms, from microorganisms to marine megafauna, including rare, cryptic, fragile, or otherwise difficult-to-observe taxa. They provide information ranging from the detection of individual taxa to community composition, genetic diversity, and, where relevant, functional potential and activity.
 
@@ -12,7 +12,7 @@ Environmental DNA can be collected actively, through discrete water or sediment 
 
 Environmental sampling can often be integrated into routine oceanographic operations, providing complementary biodiversity information with relatively little additional sampling effort. However, the reliability and comparability of resulting data depend on appropriate sampling design, contamination control, replication, and comprehensive metadata, as outlined in this section.
 
-## 2.13.2 BBNJ Relevance
+## 12.2 BBNJ Relevance
 
 *Key applications:* biodiversity baseline assessments, species detection and distribution mapping, identification of ecologically significant areas, monitoring of biodiversity change, environmental impact assessments, and assessment of ecosystem responses to environmental change.
 
@@ -20,11 +20,16 @@ eDNA/eRNA can provide biodiversity information across multiple depth zones, habi
 
 Environmental samples and associated sequence data may also fall under Part II provisions for marine genetic resources (MGRs) and digital sequence information (DSI). As their application to eDNA/eRNA sampling remains uncertain, researchers should confirm relevant notification and reporting requirements with their national authorities and maintain traceability between samples and sequence data, including Standardised Batch Identifiers where applicable.
 
-## 2.13.3 Common Observations/Technologies
+**Guidance needed:** Clarification of whether eDNA/eRNA sampling should be subject to notification and reporting by default pending clarification of its treatment as marine genetic resources (MGRs) under the BBNJ Agreement at COP1.
+{ .contribution-prompt }
+
+[:lucide-file-pen-line: Contribute additional guidance →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=1-content-update.yml){ .contribution-button .expand }
+
+## 12.3 Common Observations/Technologies
 
 The proportion of deep-sea biodiversity recovered by eDNA is determined jointly by substrate, collection platform, and molecular approach. Because deep-sea samples can rarely be re-collected, these choices should be made together at the survey-design stage and matched to the inference required.
 
-***Molecular approaches***
+### 12.3.1 Molecular Approaches
 
 | **Molecular approach** | **Inferences supported** | **Principal limitations and considerations** |
 |------------------------|------------------------|------------------------|
@@ -34,24 +39,30 @@ The proportion of deep-sea biodiversity recovered by eDNA is determined jointly 
 | **Environmental RNA (eRNA) metabarcoding and targeted assays** | Taxonomic occurrence and community composition using RNA-derived markers, potentially providing complementary information to eDNA on recent biological presence. | RNA persistence varies with environmental conditions and transcript type. Detection does not necessarily indicate living organisms. Requires rapid, appropriate preservation, RNA-specific controls and removal of contaminating DNA. Field-based applications in deep-ocean environments remain limited, and sampling and interpretation are not yet well standardised. |
 | **Metatranscriptomics** | Community-wide gene expression and expressed functional potential, providing information on biological responses to environmental conditions, particularly in microbial communities. | Requires rapid RNA preservation, sufficient RNA quality and sequencing depth. Transcript abundance does not necessarily reflect realised metabolic activity. Deep-sea applications remain limited. |
 
-***Substrate**.* Select water, sediment or both according to the target communities, with paired sampling where both pelagic and benthic biodiversity are of interest. These substrates capture different biodiversity signals, as waterborne eDNA is influenced by transport and mixing, whereas sedimentary eDNA may integrate biological material over longer timescales. Paired deep-sea samples have shown as little as 3–8% overlap in molecular units ([Brandt et al., 2021](https://doi.org/10.1038/s41598-021-86396-8)). For sediment sampling, multicorers are generally preferable for quantitative comparisons, while box corers may recover greater richness. Where feasible, prioritise spatial replication across stations over additional cores at individual stations.
+### 12.3.2 Substrate
 
-***Microbial communities.*** Water and sediment samples can support microbial community profiling (16S/18S), shotgun metagenomics and metatranscriptomics to characterise taxonomic diversity, functional potential and gene expression. Water-column sampling may incorporate size fractionation (e.g. \>3 µm particle-associated and 0.22 - 3 µm free-living-enriched fractions), while sediment sampling requires consideration of sediment depth, spatial heterogeneity, sample homogenisation and preservation. Paired environmental and biogeochemical measurements, including oxygen, nutrients, particulate organic carbon and nitrogen (POC/PON), provide important context for interpreting microbial community structure and metabolic potential. Marine microbial ecology has a longer history of standardised sampling, with established protocols for different microbial size fractions and sample types, although no single approach is universally applicable. Relevant protocols and resources are provided in Section [2.13.4](#2134-community-standards) (Community Standards).
+Select water, sediment or both according to the target communities, with paired sampling where both pelagic and benthic biodiversity are of interest. These substrates capture different biodiversity signals, as waterborne eDNA is influenced by transport and mixing, whereas sedimentary eDNA may integrate biological material over longer timescales. Paired deep-sea samples have shown as little as 3–8% overlap in molecular units ([Brandt et al., 2021](https://doi.org/10.1038/s41598-021-86396-8)). For sediment sampling, multicorers are generally preferable for quantitative comparisons, while box corers may recover greater richness. Where feasible, prioritise spatial replication across stations over additional cores at individual stations.
 
-***Samplers and platforms.*** The sampler collects the environmental material, while the platform carries or deploys it. Active samplers include Niskin bottles, in situ filtration systems, autonomous water samplers and sediment corers, while passive samplers include membranes, sorbents and natural samplers (see Section [2.13.1](#2131-overview)). These approaches capture partly distinct biodiversity signals and should not be considered interchangeable within survey designs. Samplers can be deployed from research vessels, CTD rosettes, remotely operated vehicles (ROVs), autonomous underwater vehicles (AUVs) and landers, with platform choice influencing sampling depth, spatial targeting, and the collection of associated environmental data. CTD-mounted Niskin bottles remain a widely used approach for water sampling. Dedicated eDNA sampling technologies are reviewed by [Yamahara et al. (2025)](https://doi.org/10.1002/edn3.70170), although their depth capabilities vary and full-ocean-depth sampling remains technically challenging.
+### 12.3.2 Microbial Communities
+
+Water and sediment samples can support microbial community profiling (16S/18S), shotgun metagenomics and metatranscriptomics to characterise taxonomic diversity, functional potential and gene expression. Water-column sampling may incorporate size fractionation (e.g. \>3 µm particle-associated and 0.22 - 3 µm free-living-enriched fractions), while sediment sampling requires consideration of sediment depth, spatial heterogeneity, sample homogenisation and preservation. Paired environmental and biogeochemical measurements, including oxygen, nutrients, particulate organic carbon and nitrogen (POC/PON), provide important context for interpreting microbial community structure and metabolic potential. Marine microbial ecology has a longer history of standardised sampling, with established protocols for different microbial size fractions and sample types, although no single approach is universally applicable. Relevant protocols and resources are provided in the Community Standard section below.
+
+### 12.3.2 Samplers and Platforms
+
+The sampler collects the environmental material, while the platform carries or deploys it. Active samplers include Niskin bottles, in situ filtration systems, autonomous water samplers and sediment corers, while passive samplers include membranes, sorbents and natural samplers. These approaches capture partly distinct biodiversity signals and should not be considered interchangeable within survey designs. Samplers can be deployed from research vessels, CTD rosettes, remotely operated vehicles (ROVs), autonomous underwater vehicles (AUVs) and landers, with platform choice influencing sampling depth, spatial targeting, and the collection of associated environmental data. CTD-mounted Niskin bottles remain a widely used approach for water sampling. Dedicated eDNA sampling technologies are reviewed by [Yamahara et al. (2025)](https://doi.org/10.1002/edn3.70170), although their depth capabilities vary and full-ocean-depth sampling remains technically challenging.
 
 | **Sampler** | **Common platforms** | **Sample volume or integration** |
 |------------|--------------|---------------|
-| **Niskin bottles** | CTD rosettes, ROVs, HOVs, landers | Discrete water samples; commonly 1-10 L analysed for eDNA. Larger volumes and ≥3 biological replicates are recommended where feasible (see Section [2.13.4](#2134-community-standards)). |
+| **Niskin bottles** | CTD rosettes, ROVs, HOVs, landers | Discrete water samples; commonly 1-10 L analysed for eDNA. Larger volumes and ≥3 biological replicates are recommended where feasible. |
 | **Sediment corers** (multicorer, box corer, push corer) | Wire-deployed systems, ROVs, HOVs | Discrete sediment samples, commonly subsampled by depth horizon (e.g. 0-2 cm) |
 | **Large-volume in situ filtration** (e.g. Multipuffer, InDepth) | CTD rosettes, ROVs, AUVs, landers, other wire-deployed systems | Tens to hundreds of litres, depending on system and conditions |
 | **Programmable/autonomous samplers** (e.g. RoCSI, ESP, McLane PPS/RAS) | AUVs, moorings, landers, autonomous surface vehicles | Programmable discrete or repeated collections, typically ~0.1-2 L per sample, depending on the system; filtration and in situ preservation available on some instruments. |
 | **Passive samplers** (membranes, polyurethane foam, sorbents) | All deployment platforms | DNA accumulates over the deployment period; effective sampled water volume is unknown. |
 | **Natural samplers** (e.g. sponges) | ROVs, HOVs, dredges, trawls; archived collections | DNA accumulated through biological filtration over an uncertain period |
 
-***Contextual observations.*** Wherever feasible, eDNA sampling should be co-located with hydrographic (Section [2.4](04-hydrographic-observations.md)) and conventional faunal surveys (Sections [2.10](10-benthic-biological-sampling-meiofauna-macrofauna.md), [2.12](12-pelagic-biological-observations.md)), and complemented by imagery (Section [2.6](06-video-imagery-observing-benthic.md)) and voucher specimens (Section [2.14](14-specimen-based-genomic-sampling.md)). Associated environmental measurements and metadata (see Section [2.13.4](#2134-community-standards) for metadata reporting standards) are essential for interpreting biodiversity patterns, while specimen-linked reference sequences improve the reliability and taxonomic resolution of eDNA assignments. Complementary conventional observations can provide independent evidence to support and contextualise molecular detections.
+***Contextual observations.*** Wherever feasible, eDNA sampling should be co-located with hydrographic (Section [4](04-hydrographic-observations.md)) and conventional faunal surveys (Sections [9](10-benthic-biological-sampling-meiofauna-macrofauna.md), [11](12-pelagic-biological-observations.md)), and complemented by imagery (Section [6](06-video-imagery-observing-benthic.md)) and voucher specimens (Section [13](14-specimen-based-genomic-sampling.md)). Associated environmental measurements and metadata for metadata reporting standards are essential for interpreting biodiversity patterns, while specimen-linked reference sequences improve the reliability and taxonomic resolution of eDNA assignments. Complementary conventional observations can provide independent evidence to support and contextualise molecular detections.
 
-## 2.13.4 Community Standards
+## 12.4 Community Standards
 
 **There are currently no universally agreed best-practice guidelines specifically for deep-ocean eDNA sampling.** Existing aquatic eDNA guidelines and established marine microbial protocols provide useful foundations, but methods developed for coastal and surface waters may require adaptation to deep-sea conditions.
 
@@ -65,13 +76,13 @@ The following interim recommendations address sampling design, contamination con
 
 **3. Match pore size to the target organism(s), and consider it together with volume.** Fine membranes (0.22-0.45 µm) account for two-thirds of deep-sea studies (Nester et al., in prep), a legacy of microbial ecology, and remain appropriate for prokaryotes and small eukaryotes. Much amplifiable metazoan eDNA, however, can occur in particles of 1.2-10 µm ([Power et al., 2023](https://doi.org/10.1002/edn3.497)), so coarser filters may recover comparable metazoan diversity while letting far more water through before clogging. Particle-size distributions of deep-sea eDNA are still poorly characterised, so record pore size and filter type, and size-fractionate where possible.
 
-**4. Design sampling around oceanographic and ecological gradients.** Sample across the depths, habitats and water masses relevant to the research question, using hydrographic features (e.g. deep chlorophyll maxima, oxygen minimum zones and water-mass boundaries; see Section [2.4](04-hydrographic-observations.md)) to guide sample placement. Standardise collection to a consistent diel period where possible and record local time, as vertical migration can influence eDNA composition at depth.
+**4. Design sampling around oceanographic and ecological gradients.** Sample across the depths, habitats and water masses relevant to the research question, using hydrographic features (e.g. deep chlorophyll maxima, oxygen minimum zones and water-mass boundaries; see Section [4](04-hydrographic-observations.md)) to guide sample placement. Standardise collection to a consistent diel period where possible and record local time, as vertical migration can influence eDNA composition at depth.
 
 **5. Control contamination at every step.** Change gloves between samples, decontaminate reusable sampling and filtration equipment (e.g. 15 mins in 10% bleach followed by a thorough DNA-free water rinse), and filter away from areas where tissue is processed or amplified DNA is handled. Dedicated eDNA bottles, enclosed capsule filters, and a clean space or hood on board further reduce risk. Document cleaning procedures, reagents, and rinse-water sources.
 
 **6. Include field controls and report them.** Field controls may include field blanks, filtration blanks, equipment/decontamination blanks, and cleaning-solution and rinse-water blanks. Collect field blanks (DNA-free water handled alongside environmental samples) at each station or sampling event, or at least daily. Include filtration blanks for each filtration session and, when reusing equipment, decontamination blanks by passing DNA-free water through cleaned equipment to check for residual contamination. Retain samples of cleaning solutions (e.g. bleach) and rinse water to identify potential contamination sources and assess the cleaning process. Preserve and transport all controls alongside environmental samples, and document when and how they were collected.
 
-**7. Follow established metadata and reporting standards.** Adhere to the [FAIRe checklist](https://doi.org/10.1002/edn3.70100) for sample collection and associated environmental metadata, alongside complementary standards such as MIxS (<mark>see Table XX</mark>). Record the sampling platform and equipment, sample volume or sediment mass, actual volume filtered, filtration and preservation methods, and all field controls. Maintain traceability between samples and associated environmental observations using unique identifiers, including Standardised Batch Identifiers (SBIs) where applicable under the BBNJ Agreement.
+**7. Follow established metadata and reporting standards.** Adhere to the [FAIRe checklist](https://doi.org/10.1002/edn3.70100) for sample collection and associated environmental metadata, alongside complementary standards such as MIxS. Record the sampling platform and equipment, sample volume or sediment mass, actual volume filtered, filtration and preservation methods, and all field controls. Maintain traceability between samples and associated environmental observations using unique identifiers, including Standardised Batch Identifiers (SBIs) where applicable under the BBNJ Agreement.
 
 **8. Minimise time to filtration.** Keep water cold (~4 °C) and dark, filter within a few hours of collection, and record the elapsed time. Where feasible, in situ filtration can reduce delays associated with sample recovery.
 
@@ -96,13 +107,13 @@ In the absence of a deep-sea standard, the resources below provide the protocols
 | [Australian Microbiome](https://www.australianmicrobiome.com/protocols/) | Protocols | Regularly updated manual for sample collection, processing, sequencing and contextual metadata, plus amplicon bioinformatic workflows |
 | [Earth Microbiome Project](https://earthmicrobiome.org/protocols-and-standards/) | Protocols | 16S, 18S and ITS amplicon, DNA extraction and metadata protocols widely used for microbial amplicon work |
 
-## 2.13.5 Data Sharing Pathways
+## 12.5 Data Sharing Pathways
 
 Treat eDNA as linked molecular and biodiversity data, with different data types deposited in appropriate, interconnected repositories. Deposit raw sequence data & molecular metadata in INSDC (ENA / NCBI / DDBJ) and publish DNA-derived biodiversity observations through OBIS and/or GBIF. Use established interoperable standards including Darwin Core (DwC), the DNA-derived data extension, and MIxS, and cross-reference persistent identifiers, including the SBI where applicable, to maintain links between molecular data, biodiversity observations and associated samples.
 
 The [FAIRe (FAIR eDNA) framework](https://onlinelibrary.wiley.com/doi/10.1002/edn3.70100) provides an eDNA-specific metadata checklist and formatting guidance that builds on these existing standards. [Practical tools are available to help](https://github.com/orgs/FAIR-eDNA/repositories): [FAIRe-ator](https://github.com/FAIR-eDNA/FAIRe-ator) generates appropriate metadata templates, [FAIRe-fier](https://data.csiro.au/collection/csiro:64259) checks data/metadata against the requirements, and [FAIRe2MDT](https://github.com/FAIR-eDNA/FAIRe2MDT) can transform FAIRe-formatted metabarcoding data for the [GBIF Metabarcoding Data Toolkit (MDT)](https://mdt.gbif.org/) and onward publication. The same biodiversity records can then be mobilised through GBIF/OBIS.
 
-*<mark>Table X:</mark> Recommended repositories, metadata standards and reporting requirements for deep-sea eDNA data, associated biological material and BBNJ notifications.*
+**Recommended repositories, metadata standards and reporting requirements for deep-sea eDNA data, associated biological material and BBNJ notifications.**
 
 | **Data or material** | **Recommended repository or platform** | **Standards and reporting requirements** |
 |------------------------|------------------------|------------------------|
@@ -113,7 +124,7 @@ The [FAIRe (FAIR eDNA) framework](https://onlinelibrary.wiley.com/doi/10.1002/ed
 | BBNJ collection information | BBNJ Clearing-House Mechanism (CHM), once operational | Required collection notifications and associated SBI, in accordance with applicable BBNJ requirements |
 | Archived filters and DNA/RNA extracts | Recognised biorepository, with records accessible through [GGBN](https://www.ggbn.org/) where supported (see Section [2.14](14-specimen-based-genomic-sampling.md)) | GGBN Data Standard; persistent sample identifiers linked to associated molecular data |
 
-## 2.13.6 Additional Considerations
+## 12.6 Additional Considerations
 
 **Plan for BBNJ requirements before the voyage.** For activities involving marine genetic resources in areas beyond national jurisdiction, establish responsibilities for collection notifications, sample registration, Standardised Batch Identifiers (SBIs) and subsequent data sharing under the BBNJ Agreement. Consider relevant permits, access and benefit-sharing obligations, sample provenance and any applicable data governance requirements during cruise planning, rather than addressing these after samples have been collected.
 

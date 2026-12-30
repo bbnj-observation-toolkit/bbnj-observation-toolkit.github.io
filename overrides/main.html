@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page and "guidelines/" in page.url and page.url != "guidelines/" %}
+
+    <div class="guideline-contributor-banner">
+      <strong>Help shape these guidelines.</strong>
+      This is a living community resource.
+      We welcome your expertise and suggestions.
+
+      <div class="guideline-contributor-links">
+
+        {% if config.repo_url and page.title %}
+          {% set issue_url = config.repo_url ~ "/issues/new?template=1-content-update.yml"
+            ~ "&title=" ~ ("[Update]: " ~ page.title | striptags) | urlencode
+            ~ "&section=" ~ page.title | striptags | urlencode
+            ~ "&page=" ~ (page.canonical_url or "") | urlencode %}
+
+          <a href="{{ issue_url }}" target="_blank" rel="noopener">
+            Suggest an update →
+          </a>
+        {% endif %}
+
+        <a href="{{ 'contributing/index.md' | url }}">
+          Learn how to contribute →
+        </a>
+
+      </div>
+    </div>
+
+  {% endif %}
+  {{ super() }}
+{% endblock %}

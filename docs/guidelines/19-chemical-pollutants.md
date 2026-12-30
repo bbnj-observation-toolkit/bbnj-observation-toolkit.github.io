@@ -1,27 +1,26 @@
-# 2.19 Chemical Pollutants
+# 18. Chemical Pollutants
 
-**Keywords: <mark>\[Please Add\]</mark>**
 
-## 2.19.1 Overview
+## 18.1 Overview
 
-**<mark>\[Please add content\]</mark>**
+[:lucide-file-plus: Contribute missing content →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=2-missing-content.yml){ .contribution-button .missing }
 
-## 2.19.2 BBNJ Relevance
+## 18.2 BBNJ Relevance
 
 Research on ocean chemical pollutants reveals important pressures on biodiversity in ABNJ. Measuring contaminants such as persistent organic pollutants, heavy metals and emerging chemicals can identify pollution patterns, exposure risks and effects on marine organisms and food webs. These data can strengthen environmental baselines and support environmental impact assessment, cumulative-impact assessment and long-term monitoring, contributing to precautionary, ecosystem-based implementation of the BBNJ Agreement.
 
-## 2.19.3 Common Observations/Technologies
+## 18.3 Common Observations/Technologies
 
-**<mark>\[Please add content\]</mark>**
+[:lucide-file-plus: Contribute missing content →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=2-missing-content.yml){ .contribution-button .missing }
 
-## 2.19.4 Community Standards
+## 18.4 Community Standards
 
-**<mark>\[Please add content\]</mark>**
+[:lucide-file-plus: Contribute missing content →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=2-missing-content.yml){ .contribution-button .missing }
 
-## 2.19.5 Data Sharing Pathways
+## 18.5 Data Sharing Pathways
 
-**<mark>\[Please add content\]</mark>**
+[:lucide-file-plus: Contribute missing content →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=2-missing-content.yml){ .contribution-button .missing }
 
-## 2.19.6 What else should I keep in mind?
+## 18.6 Additional Considerations
 
-**<mark>\[Please add content\]</mark>**
+[:lucide-file-plus: Contribute missing content →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=2-missing-content.yml){ .contribution-button .missing }
