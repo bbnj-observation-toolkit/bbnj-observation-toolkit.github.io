@@ -1,6 +1,6 @@
 # 11. Pelagic Biological Observations
 
-*Contributing Authors: Hetherington, E. (Anyone else on this section?)*
+*Contributing Authors: Hetherington, E.*
 
 
 ## 11.1 Overview
