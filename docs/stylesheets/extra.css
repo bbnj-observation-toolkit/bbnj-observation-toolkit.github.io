@@ -582,6 +582,89 @@
   margin-top: 0.3rem;
 }
 
+
+/* ==================================================
+   TARGETED COMMUNITY CONTRIBUTION BUTTONS
+   ================================================== */
+
+.md-typeset .contribution-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.75rem;
+  margin: 0.25rem 0 0.75rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+/* Expand existing guidance */
+
+.md-typeset .contribution-button.expand {
+  color: #28777D;
+}
+
+.md-typeset .contribution-button.expand:hover {
+  background-color: rgba(57, 143, 150, 0.12);
+}
+
+/* Write missing content */
+
+.md-typeset .contribution-button.missing {
+  color: #CE1A52;
+}
+
+.md-typeset .contribution-button.missing:hover {
+  background-color: rgba(206, 26, 82, 0.10);
+}
+
+/* Button icons */
+
+.md-typeset .contribution-button .twemoji {
+  display: inline-flex;
+  align-items: center;
+}
+
+.md-typeset .contribution-button svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+}
+
+/* Dark mode */
+
+[data-md-color-scheme="slate"]
+.md-typeset .contribution-button.expand {
+  color: #71C4CA;
+}
+
+[data-md-color-scheme="slate"]
+.md-typeset .contribution-button.missing {
+  color: #F05B89;
+}
+
+/* Community contribution prompts */
+
+.md-typeset .contribution-prompt {
+  font-size: 0.75rem;
+  font-style: italic;
+  color: var(--md-default-fg-color--light);
+  margin-bottom: 0.25rem;
+}
+
+.md-typeset .contribution-prompt strong {
+  color: var(--toolkit-pink);
+  font-weight: 600;
+}
+
+[data-md-color-scheme="slate"]
+.md-typeset .contribution-prompt {
+  color: #A9B8C4;
+}
 /* ==========================================================
    END OF STYLESHEET
    ========================================================== */

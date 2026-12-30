@@ -1,18 +1,18 @@
-# 2.1 Seafloor Echosounders & Sonars: Seabed Mapping
+# 1. Seafloor Echosounders & Sonars: Seabed Mapping
 
 *Contributing Authors: Von Krusenstiern, K., and Wright, D.*
 
 **Keywords:** Seabed 2030, seafloor habitat
 
-## 2.1.1 Overview
+## 1.1 Overview
 
 While there are many ways to conduct seabed mapping, this section focuses on a commonly utilized set of acoustic sonars, including Multibeam Echosounder (MBES), sidescan sonars (SSS), Synthetic Aperture Sonar (SAS), and Sub-Bottom Profilers. At the basic level, these sonars emit a sound pulse (ping) and then listen to the echo. Combined with a known speed of sound through the water column, the amount of time it takes the ping to hit the bottom and the echo to return informs us of the distance to the bottom. When the sonar is deployed, a map of the seafloor can be built from the series of pings. Additionally, the intensity of the return echo (‘backscatter’) can inform the substrate type.
 
-## 2.1.2 Relevance to BBNJ
+## 1.2 Relevance to BBNJ
 
 Seabed mapping is a critical first step for surveying the ABNJ to identify and home in on areas of interest which link to each of the pillars of the BBNJ Agreement. Describing the bathymetry and relief of the seafloor is essential to understanding the different features, habitats and the ecosystems that they host. Biodiversity management requires fundamental information about habitat types and, when maps are combined with biological observations, environmental data and oceanography, they can help identify candidate areas for ABMTs including MPAs - one of the BBNJ Agreements principal pillars ([Evans et al 2015](https://doi.org/10.1093/icesjms/fsv012); [Howell et al., 2016](https://doi.org/10.1016/j.dsr.2016.07.005)). Seabed information also helps establish environmental baseline against which impacts can be assessed. Bathymetry provides a base layer onto which biological characterisation elements and predictions can be integrated. Mapping can also enable more targeted scientific expeditions, helping to locate areas which are most likely to harbour novel genetic diversity - thereby linking to the MGR element of BBNJ. Finally, capacity building and technology transfer in terms of mapping technology and expertise can strengthen a countries’ ability to participate meaningfully in BBNJ implementation.
 
-## 2.1.3 Common Observations/Technologies
+## 1.3 Common Observations/Technologies
 
 -   **Single-beam sonar (SBES) :** sends a single beam of sound straight down to get a single depth reading at a time. Nearly every vessel will have some version of a single-beam sonar. The generated dataset will be soundings in a straight line.
 
@@ -26,7 +26,7 @@ Seabed mapping is a critical first step for surveying the ABNJ to identify and h
 
 These sonars can be deployed on vessels (hull, over-the-side), autonomous vehicles such as Autonomous Underwater Vehicles (AUV) and Autonomous Surface Vehicles (ASV), Remote Operated Vehicles (ROV) and/or Human Occupied Vehicles (HOV), and in the case of sidescan sonars, as tow-bodies.
 
-## 2.1.4 Community Guidelines
+## 1.4 Community Guidelines
 
 Sidescan Sonar, Multibeam Echosounder, Synthetic Aperture Sonar, and Sub Bottom Profiler data are collected with manufacturer specific and/or commercially available software (i.e: Qinsy, Navi, HyPack) that couples the acoustic returns with high resolution motion and position data. These software(s) generate raw data files that can be stitched together in a relevant post-processing software. Generally, manufacturer specific softwares and/or commercially available softwares are an additional license cost in addition to the sonar hardware.
 
@@ -34,38 +34,36 @@ Raw data are processed into data formats useful for further scientific analysis 
 
 There are a variety of community created guidelines for acquiring and processing SSS, MBES, SAS, and/or SBP data. Descriptions can be found at the following websites
 
--   Ocean Mapping Wiki - <https://github.com/oceanmapping/community/wiki>
+-   [Ocean Mapping Wiki](https://github.com/oceanmapping/community/wiki)
 
--   Ocean Best Practices - <https://oceanbestpractices.org/>
+-   [Ocean Best Practices](https://oceanbestpractices.org/)
 
--   General Bathymetric Chart of the Oceans (GEBCO) guidelines - <https://www.gebco.net/about-us/committees-groups/tscom>
+-   [General Bathymetric Chart of the Oceans (GEBCO) Guidelines](https://www.gebco.net/about-us/committees-groups/tscom)
 
--   GEBCO transit guidelines - <https://www.gebco.net/news/gebco-guidance-multibeam-transit-mapping-document>
+-   [GEBCO transit guidelines](https://www.gebco.net/news/gebco-guidance-multibeam-transit-mapping-document)
 
--   GEOHAB (Marine Geological and Biological Habitat Mapping) Backscatter Working Group Guidelines and Recommendations - <https://geohab.org/backscatter-working-group/>
+-   [GEOHAB (Marine Geological and Biological Habitat Mapping) Backscatter Working Group](https://geohab.org/backscatter-working-group/) Guidelines and Recommendations
 
--   [A](https://geohab.org/backscatter-working-group/)ussebed one for backscatter
+-   [AusSeabed MUltibeam Guidelines](https://www.ausseabed.gov.au/resources/publications/Multibeam-Guidelines_v2.pdf)
 
--   [A](https://geohab.org/backscatter-working-group/)us seabed one for SBP
+-   [AusSeabed Sub-bottom Profiling Guidelines](https://ecat.ga.gov.au/geonetwork/srv/api/records/4c1f7f58-3987-4b60-a3bb-c391dcea00bf)
 
 Common practice is to document survey objectives, survey type, acquisition settings, and survey geodetics during all acoustic surveys during a research cruise. A thorough report also includes information about ancillary equipment to acquisition including position sensors, motion sensors, sound velocity sensors, and sound velocity profiling equipment. Geodetics reporting includes defining horizontal and vertical datums of acquisition. This information is useful for future organizations and/or parties using the data.
 
-## 2.1.5 Data Sharing Pathways
+## 1.5 Data Sharing Pathways
 
-While there are many ways to process and store raw and derived sea-mapping data products, the ultimate goal should be the integration of these data into the global GEBCO repository. Common pathways to get there include:
+While there are many ways to process and store raw and derived sea-mapping data products, the ultimate goal should be the integration of these data into the global GEBCO repository. 
 
--   Raw data - MGDS → NCEI; MGDS → GMRT → GEBCO; EMODnet??
+**Guidance needed:** Common data sharing pathways for raw, processed, and gridded data, including the roles of MGDS, NCEI, GMRT, GEBCO, and EMODnet.
+{ .contribution-prompt }
 
--   Processed data - MGDS → NCEI; MGDS → GMRT → GEBCO;
+[:lucide-file-pen-line: Contribute additional guidance →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=1-content-update.yml){ .contribution-button .expand }
 
--   Gridded data MGDS → GMRT → GEBCO
+## 1.6 Additional Considerations
 
-## 2.1.6 Additional Considerations
+**Guidance needed:** Sound velocity profiles, instrument calibration (MBES → MAC), ping synchronization, and frequency-dependent considerations.
+{ .contribution-prompt }
 
--   Sound Velocity Profiles
+[:lucide-file-plus: Contribute missing content →](https://github.com/bbnj-observation-toolkit/bbnj-observation-toolkit.github.io/issues/new?template=2-missing-content.yml){ .contribution-button .missing }
 
--   Calibrations - MBES → MAC
 
--   Syncing Pings
-
--   Frequency dependent

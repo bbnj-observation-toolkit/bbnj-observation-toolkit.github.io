@@ -3,7 +3,6 @@ hide:
   - toc
 ---
 
-
 # Data Collection & Sharing Guidelines
 
 The following section provides short guidelines for various sampling techniques based on broader community standards. These are not meant to be a prescriptive or mandatory protocol for sampling in Areas Beyond National Jurisdiction (ABNJ), but rather a compilation of suggested protocols. By using standard protocols whenever possible, data collected by disparate sampling missions will be more interoperable and better allow us to collectively make use of limited data within ABNJ. Sections are intentionally kept brief, for complete details on any of the standards, review the linked reference documents.
@@ -20,12 +19,11 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
 </div>
 
-
 ## Explore the guidelines
 
 <div class="grid cards" markdown>
 
--   **2.1 Seabed Mapping**
+-   **1. Seabed Mapping**
 
     ---
 
@@ -33,7 +31,7 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](01-seafloor-echosounders-sonars-seabed-mapping.md)
 
--   **2.2 Active Acoustics**
+-   **2. Active Acoustics**
 
     ---
 
@@ -41,7 +39,7 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](02-active-acoustic-systems-observing-pelagic.md)
 
--   **2.3 Passive Acoustics**
+-   **3. Passive Acoustics**
 
     ---
 
@@ -49,19 +47,19 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](03-passive-acoustic-monitoring-observing-ocean.md)
 
--   **2.4 Hydrographic Observations**
+-   **4. Hydrographic Observations**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](04-hydrographic-observations.md)
 
--   **2.5 Geological Sampling**
+-   **5. Geological Sampling**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](05-geological-sampling.md)
 
--   **2.6 Benthic Imagery**
+-   **6. Benthic Imagery**
 
     ---
 
@@ -69,7 +67,7 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](06-video-imagery-observing-benthic.md)
 
--   **2.7 Baited Camera Systems**
+-   **7. Baited Camera Systems**
 
     ---
 
@@ -77,19 +75,19 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](07-baited-camera-systems-remote-underwater.md)
 
--   **2.9 Benthic Microfauna & Microbiota**
+-   **8. Benthic Microfauna & Microbiota**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](09-benthic-biological-sampling-microfauna-microbiota.md)
 
--   **2.10 Benthic Meiofauna & Macrofauna**
+-   **9. Benthic Meiofauna & Macrofauna**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](10-benthic-biological-sampling-meiofauna-macrofauna.md)
 
--   **2.11 Benthic Megafauna**
+-   **10. Benthic Megafauna**
 
     ---
 
@@ -97,19 +95,19 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](11-benthic-biological-sampling-megafauna.md)
 
--   **2.12 Pelagic Biology**
+-   **11. Pelagic Biology**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](12-pelagic-biological-observations.md)
 
--   **2.13 Environmental DNA/RNA**
+-   **12. Environmental DNA/RNA**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](13-environmental-dna-rna.md)
 
--   **2.14 Genomic Sampling**
+-   **13. Genomic Sampling**
 
     ---
 
@@ -117,7 +115,7 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](14-specimen-based-genomic-sampling.md)
 
--   **2.15 Aerial & Visual Surveys**
+-   **14. Aerial & Visual Surveys**
 
     ---
 
@@ -125,7 +123,7 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](15-megafauna-aerial-visual-surveys.md)
 
--   **2.16 Megafauna Tracking**
+-   **15. Megafauna Tracking**
 
     ---
 
@@ -133,25 +131,25 @@ We welcome your expertise, feedback, additions, and suggested revisions. Help us
 
     [:octicons-arrow-right-24: View guidelines](16-charismatic-megafauna-tracking.md)
 
--   **2.17 Marine Macrolitter**
+-   **16. Marine Macrolitter**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](17-debris-plastic-marine-macrolitter.md)
 
--   **2.18 Marine Microplastics**
+-   **17. Marine Microplastics**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](18-debris-plastic-marine-microplastics.md)
 
--   **2.19 Chemical Pollutants**
+-   **18. Chemical Pollutants**
 
     ---
 
     [:octicons-arrow-right-24: View guidelines](19-chemical-pollutants.md)
 
--   **2.20 Atmospheric Research**
+-   **19. Atmospheric Research**
 
     ---
 

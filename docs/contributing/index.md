@@ -10,7 +10,21 @@ The BBNJ Observation Toolkit is a living community resource, built by and for th
 
 Whether you have a small correction, a new resource, or expertise to share, we welcome your contribution.
 
-## Share your expertise
+## Where your expertise is needed
+
+All guidelines are open to community review and improvement. Throughout the Toolkit, you will also find targeted invitations highlighting areas where community expertise is particularly needed.
+
+<span class="contribution-button expand" markdown>:lucide-file-pen-line: Contribute additional guidance →</span>
+
+Existing guidance would benefit from further development, additional detail, recommended practices, standards, or supporting resources.
+
+<span class="contribution-button missing" markdown>:lucide-file-plus: Contribute missing content →</span>
+
+An identified gap where new guidance or content is needed.
+
+**Every contribution counts.** You do not need to write an entire section or provide publication-ready text. Suggested wording, relevant references, examples, standards, and practical recommendations are all valuable contributions.
+
+## How to share your expertise
 
 You don't need technical or coding experience to contribute. Choose the option that best describes how you'd like to help.
 
@@ -45,7 +59,7 @@ You don't need technical or coding experience to contribute. Choose the option t
 
     Comfortable working with GitHub? Propose changes directly to the guidelines through a pull request.
 
-    [Learn how to edit directly →](#edit-the-guidelines-directly)
+    [Learn how to edit directly →](#how-to-edit-the-guidelines-directly)
 
 </div>
 
@@ -53,7 +67,7 @@ You can also use the **Suggest an update** button (:lucide-message-square-plus:)
 
 A free [GitHub account](https://github.com/signup) is currently required to submit contributions.
 
-## What happens to your contribution?
+## How your contribution is reviewed
 
 <div class="contribution-process" markdown>
 
@@ -89,7 +103,7 @@ Accepted changes are incorporated through a pull request. Once merged, the websi
 
 </div>
 
-## Edit the guidelines directly
+## How to edit the guidelines directly
 
 For contributors comfortable using GitHub, the **Edit this page** button (:material-file-edit-outline:) opens the page's Markdown file on GitHub.
 
@@ -102,7 +116,7 @@ When editing the guidelines:
 - Add new acronyms to both `includes/abbreviations.md` and the [Glossary](../glossary.md).
 - See the [Markdown reference](markdown.md) for formatting.
 
-## Technical resources
+## Where to find technical resources
 
 For contributors and maintainers working directly with the website.
 
